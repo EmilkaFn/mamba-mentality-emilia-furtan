@@ -1,0 +1,346 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  background-color: #000000;
+  color: #FFFFFF;
+  font-family: Arial, Helvetica, sans-serif;
+  margin: 0;
+}
+
+/* Header */
+
+header {
+  max-width: 740px;
+  margin: 0 auto;
+  padding: 30px 20px 20px;
+  text-align: center;
+}
+
+.eyebrow {
+  color: #FDB927;
+  font-size: 13px;
+  letter-spacing: 4px;
+  line-height: 1.7;
+}
+
+.hero-image {
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  height: auto;
+  margin: 20px auto;
+}
+
+#main-title {
+  color: #FDB927;
+  font-size: clamp(32px, 8vw, 60px);
+  font-weight: 900;
+  letter-spacing: 3px;
+  line-height: 1.15;
+  margin: 15px 0 10px;
+}
+
+header h2 {
+  color: #FFFFFF;
+  font-size: clamp(23px, 5vw, 30px);
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.subtitle {
+  color: #999999;
+  font-size: 15px;
+  letter-spacing: 1px;
+  margin: 12px 0;
+}
+
+/* Main content */
+
+main {
+  max-width: 740px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+/* Career statistics */
+
+.stats {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  gap: 10px;
+  background-color: #70301C;
+  border-radius: 12px;
+  padding: 24px 12px;
+  margin-bottom: 24px;
+  text-align: center;
+}
+
+.stat {
+  flex: 1;
+}
+
+.stat h3 {
+  color: #FDB927;
+  font-size: 36px;
+  font-weight: 900;
+  margin: 0;
+}
+
+.stat p {
+  color: #FFFFFF;
+  font-size: 14px;
+  margin: 8px 0 0;
+}
+
+/* Main storytelling sections */
+
+.card {
+  background-color: #70301C;
+  border-radius: 12px;
+  padding: 24px;
+  margin-bottom: 24px;
+}
+
+.card h2 {
+  color: #FDB927;
+  font-size: 28px;
+  line-height: 1.3;
+  margin: 0 0 18px;
+}
+
+.card img {
+  display: block;
+  width: 100%;
+  height: auto;
+  background-color: #000000;
+  border: 8px solid #000000;
+  border-radius: 8px;
+  margin: 0 auto 24px;
+}
+
+.card p,
+.memorial p {
+  color: #FFFFFF;
+  font-size: 20px;
+  line-height: 1.8;
+  margin: 0 0 18px;
+}
+
+.card p:last-child,
+.memorial p:last-child {
+  margin-bottom: 0;
+}
+
+.gold,
+.memorial .gold {
+  color: #FDB927;
+  font-weight: bold;
+}
+
+/* Career achievements and lessons */
+
+.legacy,
+.lessons {
+  border-top: 1px solid #FDB927;
+  margin-top: 40px;
+  padding: 28px 10px 10px;
+}
+
+.legacy h2,
+.lessons h2,
+.memorial h2 {
+  color: #FDB927;
+  font-size: 34px;
+  font-weight: bold;
+  line-height: 1.3;
+  text-align: center;
+  margin: 0 0 24px;
+}
+
+.legacy h3 {
+  color: #FFFFFF;
+  font-size: 24px;
+  text-align: center;
+  margin: 0 0 20px;
+}
+
+.achievements,
+.lesson-list {
+  padding: 0;
+  margin: 0;
+}
+
+.achievements li,
+.lesson-list li {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  border-bottom: 1px solid #333333;
+  padding: 18px 0;
+  color: #FFFFFF;
+  font-size: 20px;
+  line-height: 1.8;
+}
+
+.achievements li:last-child,
+.lesson-list li:last-child {
+  border-bottom: none;
+}
+
+.number {
+  display: inline-block;
+  flex: 0 0 80px;
+  color: #FDB927;
+  font-size: 32px;
+  font-weight: 900;
+  line-height: 1.2;
+}
+
+/* Memorial */
+
+.memorial {
+  background-color: #101010;
+  border-top: 1px solid #FDB927;
+  border-radius: 12px;
+  margin-top: 40px;
+  padding: 30px 24px;
+}
+
+/* Links */
+
+a {
+  color: #FDB927;
+  text-decoration: underline;
+}
+
+a:hover {
+  color: #FFFFFF;
+}
+
+a:focus-visible {
+  outline: 2px solid #FDB927;
+  outline-offset: 4px;
+}
+
+/* Footer */
+
+footer {
+  max-width: 700px;
+  margin: 20px auto 0;
+  padding: 30px 20px;
+  border-top: 1px solid #70301C;
+  text-align: center;
+}
+
+footer h2 {
+  color: #FDB927;
+  font-size: 32px;
+  font-weight: 900;
+  line-height: 1.3;
+  margin: 0 0 20px;
+}
+
+footer h3 {
+  color: #FFFFFF;
+  font-size: 16px;
+  font-weight: normal;
+  line-height: 1.7;
+  margin: 0 0 15px;
+}
+
+footer h4 {
+  color: #AAAAAA;
+  font-size: 14px;
+  font-weight: normal;
+  margin: 0 0 28px;
+}
+
+.credits {
+  border-top: 1px solid #333333;
+  padding-top: 20px;
+  color: #AAAAAA;
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.credits p {
+  margin: 6px 0;
+}
+
+.credits h5 {
+  color: #DDDDDD;
+  font-weight: bold;
+  font-size: 14px;
+  margin: 6px 0;
+}
+
+.credits h6 {
+  color: #DDDDDD;
+  font-weight: normal;
+  font-size: 13px;
+  margin: 12px 0 6px;
+}
+
+.credits .author {
+  color: #AAAAAA;
+  font-size: 14px;
+  margin-top: 24px;
+}
+
+/* Responsive layout for smaller screens */
+
+@media (max-width: 480px) {
+
+  header {
+    padding: 25px 16px 15px;
+  }
+
+  main {
+    padding: 16px;
+  }
+
+  .card,
+  .memorial {
+    padding: 20px;
+  }
+
+  .eyebrow {
+    font-size: 11px;
+    letter-spacing: 3px;
+  }
+
+  .stat h3 {
+    font-size: 32px;
+  }
+
+  .stat p {
+    font-size: 12px;
+  }
+
+  .card h2 {
+    font-size: 25px;
+  }
+
+  .legacy h2,
+  .lessons h2,
+  .memorial h2 {
+    font-size: 30px;
+  }
+
+  .number {
+    flex-basis: 70px;
+  }
+
+  .achievements li,
+  .lesson-list li {
+    gap: 12px;
+  }
+
+  footer h2 {
+    font-size: 28px;
+  }
+
+}
